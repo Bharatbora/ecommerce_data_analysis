@@ -19,7 +19,7 @@ The objectives of this project are to:
 
 ## Dataset Overview
 
-# ERD (Schema Overview)
+## ERD (Schema Overview)
 
 ![ERD](erd.png)
 
